@@ -3,41 +3,332 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
 <title>Farmers Vegetables Hub | Fresh Vegetables Online</title>
-<meta name="description" content="Buy fresh vegetables online in Rajendra Nagar, Shivarampally, Budwel and Bhavani Colony.">
+
+<meta name="description" content="Order fresh vegetables online in Rajendra Nagar, Shivarampally, Budwel and Bhavani Colony, Hyderabad.">
 
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{font-family:Arial,sans-serif;background:#f7faf5;color:#243326}
-header{background:#176b38;color:white;padding:18px 5%;display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:15px}
-.logo{font-size:22px;font-weight:bold}
-header button,.shop-btn{border:0;border-radius:8px;padding:12px 20px;font-weight:bold;cursor:pointer}
-header button{background:white;color:#176b38}
-.hero{min-height:380px;background:linear-gradient(90deg,rgba(0,40,15,.82),rgba(0,0,0,.15)),url('https://images.unsplash.com/photo-1540420773420-3366772f4999?w=1600') center/cover;display:flex;align-items:center;padding:50px 8%;color:white}
-.hero-content{max-width:550px}
-.hero h1{font-size:42px;margin-bottom:15px}
-.hero p{font-size:18px;line-height:1.6;margin-bottom:25px}
-.shop-btn{background:#f5c542;color:#24421e;font-size:16px}
-.search{padding:25px 5%;text-align:center}
-.search input{width:90%;max-width:600px;padding:15px;border:1px solid #ddd;border-radius:10px;font-size:16px}
-section{padding:25px 5%}
-h2{color:#176b38;margin-bottom:22px}
-.categories{display:flex;gap:12px;flex-wrap:wrap}
-.category{background:white;padding:15px 20px;border:1px solid #e3e9df;border-radius:10px;cursor:pointer;font-weight:bold;color:#176b38}
-.products{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:20px}
-.card{background:white;border-radius:13px;overflow:hidden;box-shadow:0 3px 12px rgba(0,0,0,.07)}
-.card img{width:100%;height:155px;object-fit:cover}
-.details{padding:15px}
-.details h3{margin-bottom:9px}
-.price{color:#176b38;font-weight:bold;font-size:19px;margin-bottom:12px}
-.card button{width:100%;padding:11px;background:#176b38;color:white;border:0;border-radius:7px;cursor:pointer}
-.cart{background:white;margin:25px 5%;padding:22px;border-radius:12px}
-.cart-item{padding:12px 0;border-bottom:1px solid #eee;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
-.cart button{padding:6px 10px;cursor:pointer}
-.checkout{width:100%;padding:15px;margin-top:20px;background:#176b38;color:white;border:0;border-radius:8px;font-size:16px;cursor:pointer}
-.hidden{display:none}
-footer{background:#14552e;color:white;text-align:center;padding:35px 15px;line-height:2;margin-top:35px}
-@media(max-width:600px){.hero h1{font-size:30px}.hero{min-height:320px}.products{grid-template-columns:repeat(2,minmax(0,1fr))}.card img{height:120px}}
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+body{
+font-family:Arial,sans-serif;
+background:#f6f9f3;
+color:#243326;
+}
+
+header{
+background:#176b38;
+color:white;
+padding:18px 5%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+flex-wrap:wrap;
+gap:15px;
+}
+
+.logo{
+font-size:23px;
+font-weight:bold;
+}
+
+header button{
+background:#f5c542;
+color:#174d29;
+border:0;
+padding:12px 20px;
+border-radius:8px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.hero{
+min-height:390px;
+background:
+linear-gradient(90deg,rgba(0,40,15,.85),rgba(0,0,0,.2)),
+url('https://images.unsplash.com/photo-1540420773420-3366772f4999?w=1600')
+center/cover;
+display:flex;
+align-items:center;
+padding:50px 8%;
+color:white;
+}
+
+.hero-content{
+max-width:550px;
+}
+
+.hero h1{
+font-size:43px;
+margin-bottom:15px;
+}
+
+.hero p{
+font-size:18px;
+line-height:1.6;
+margin-bottom:25px;
+}
+
+.shop-btn{
+background:#f5c542;
+color:#24421e;
+padding:14px 25px;
+border:0;
+border-radius:8px;
+font-weight:bold;
+cursor:pointer;
+font-size:16px;
+}
+
+.features{
+display:grid;
+grid-template-columns:repeat(3,1fr);
+gap:15px;
+padding:25px 5%;
+}
+
+.feature{
+background:white;
+padding:20px;
+text-align:center;
+border-radius:12px;
+box-shadow:0 3px 10px #0000000d;
+}
+
+.feature h3{
+color:#176b38;
+margin-bottom:8px;
+}
+
+.search{
+padding:20px 5%;
+text-align:center;
+}
+
+.search input{
+width:100%;
+max-width:650px;
+padding:15px;
+border:1px solid #ddd;
+border-radius:10px;
+font-size:16px;
+}
+
+section{
+padding:25px 5%;
+}
+
+h2{
+color:#176b38;
+margin-bottom:20px;
+}
+
+.categories{
+display:flex;
+gap:12px;
+flex-wrap:wrap;
+}
+
+.category{
+background:white;
+padding:12px 20px;
+border:1px solid #dce8d8;
+border-radius:25px;
+cursor:pointer;
+font-weight:bold;
+color:#176b38;
+}
+
+.category.active,
+.category:hover{
+background:#176b38;
+color:white;
+}
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(190px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+border-radius:14px;
+overflow:hidden;
+box-shadow:0 3px 12px rgba(0,0,0,.07);
+transition:.2s;
+}
+
+.card:hover{
+transform:translateY(-4px);
+}
+
+.card img{
+width:100%;
+height:165px;
+object-fit:cover;
+}
+
+.details{
+padding:15px;
+}
+
+.details h3{
+margin-bottom:8px;
+}
+
+.price{
+color:#176b38;
+font-weight:bold;
+font-size:20px;
+margin-bottom:12px;
+}
+
+.details select{
+width:100%;
+padding:10px;
+margin-bottom:10px;
+border:1px solid #ddd;
+border-radius:7px;
+}
+
+.add-btn{
+width:100%;
+padding:12px;
+background:#176b38;
+color:white;
+border:0;
+border-radius:8px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.add-btn:hover{
+background:#0d4c26;
+}
+
+.cart{
+background:white;
+margin:25px 5%;
+padding:22px;
+border-radius:12px;
+box-shadow:0 3px 12px #0000000d;
+}
+
+.cart-item{
+padding:14px 0;
+border-bottom:1px solid #eee;
+display:flex;
+justify-content:space-between;
+gap:12px;
+align-items:center;
+flex-wrap:wrap;
+}
+
+.cart-controls button{
+padding:7px 11px;
+cursor:pointer;
+border:1px solid #ddd;
+background:#f7f7f7;
+border-radius:5px;
+}
+
+.checkout{
+width:100%;
+padding:15px;
+margin-top:20px;
+background:#168b42;
+color:white;
+border:0;
+border-radius:8px;
+font-size:17px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.checkout:hover{
+background:#0d6b30;
+}
+
+.hidden{
+display:none;
+}
+
+.empty{
+color:#777;
+padding:15px 0;
+}
+
+.delivery{
+background:#e7f3e7;
+padding:30px 5%;
+text-align:center;
+line-height:2;
+}
+
+.delivery h2{
+margin-bottom:10px;
+}
+
+footer{
+background:#14552e;
+color:white;
+text-align:center;
+padding:35px 15px;
+line-height:2;
+margin-top:30px;
+}
+
+footer h2{
+color:white;
+}
+
+@media(max-width:600px){
+
+.hero{
+min-height:330px;
+padding:35px 7%;
+}
+
+.hero h1{
+font-size:31px;
+}
+
+.hero p{
+font-size:16px;
+}
+
+.features{
+grid-template-columns:1fr;
+}
+
+.products{
+grid-template-columns:repeat(2,minmax(0,1fr));
+gap:12px;
+}
+
+.card img{
+height:120px;
+}
+
+.details{
+padding:10px;
+}
+
+.details h3{
+font-size:15px;
+}
+
+.price{
+font-size:17px;
+}
+
+}
 </style>
 </head>
 
@@ -45,136 +336,431 @@ footer{background:#14552e;color:white;text-align:center;padding:35px 15px;line-h
 
 <header>
 <div class="logo">🥬 Farmers Vegetables Hub</div>
-<button onclick="showCart()">🛒 Cart (<span id="count">0</span>)</button>
+
+<button onclick="showCart()">
+🛒 Cart (<span id="count">0</span>)
+</button>
 </header>
 
 <div class="hero">
+
 <div class="hero-content">
+
 <h1>Fresh Vegetables, Fresh Life!</h1>
-<p>Farm-fresh vegetables delivered to your doorstep. Quality you can trust, freshness you can taste.</p>
-<button class="shop-btn" onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">Shop Now →</button>
+
+<p>
+Fresh vegetables directly for your family.
+Quality products, affordable prices and convenient home delivery.
+</p>
+
+<button class="shop-btn"
+onclick="document.getElementById('shop').scrollIntoView({behavior:'smooth'})">
+Shop Now →
+</button>
+
 </div>
+</div>
+
+<div class="features">
+
+<div class="feature">
+<h3>🌱 Fresh Quality</h3>
+<p>Fresh vegetables for your family.</p>
+</div>
+
+<div class="feature">
+<h3>🚚 Home Delivery</h3>
+<p>Convenient local delivery.</p>
+</div>
+
+<div class="feature">
+<h3>💚 Best Service</h3>
+<p>Easy WhatsApp ordering.</p>
+</div>
+
 </div>
 
 <div class="search">
-<input id="search" placeholder="Search your favourite vegetables..." oninput="searchProducts()">
+<input
+id="search"
+placeholder="🔍 Search vegetables..."
+oninput="searchProducts()">
 </div>
 
 <section>
+
 <h2>Shop by Category</h2>
-<div class="categories">
-<button class="category" onclick="filter('All')">All Vegetables</button>
-<button class="category" onclick="filter('Daily')">Daily Vegetables</button>
-<button class="category" onclick="filter('Leafy')">Leafy Vegetables</button>
-<button class="category" onclick="filter('Root')">Root Vegetables</button>
+
+<div class="categories" id="categories">
+
+<button class="category active"
+onclick="filter('All',this)">All Vegetables</button>
+
+<button class="category"
+onclick="filter('Daily',this)">Daily Vegetables</button>
+
+<button class="category"
+onclick="filter('Leafy',this)">Leafy Vegetables</button>
+
+<button class="category"
+onclick="filter('Root',this)">Root Vegetables</button>
+
+<button class="category"
+onclick="filter('Other',this)">Other Vegetables</button>
+
 </div>
+
 </section>
 
 <section id="shop">
-<h2>Fresh Vegetables</h2>
+
+<h2>🥕 Our Fresh Vegetables</h2>
+
+<p style="margin-bottom:20px;color:#666">
+Choose your vegetables and select ½ kg, 1 kg or 2 kg.
+</p>
+
 <div class="products" id="products"></div>
+
 </section>
 
 <div class="cart hidden" id="cart">
-<h2>Your Shopping Cart</h2>
+
+<h2>🛒 Your Shopping Cart</h2>
+
 <div id="items"></div>
-<h3>Total: ₹<span id="total">0</span></h3>
-<button class="checkout" onclick="checkout()">Order on WhatsApp</button>
+
+<h3 style="margin-top:20px">
+Total: ₹<span id="total">0</span>
+</h3>
+
+<button class="checkout" onclick="checkout()">
+📲 Order on WhatsApp
+</button>
+
+</div>
+
+<div class="delivery">
+
+<h2>🚚 Our Delivery Areas</h2>
+
+<p>Rajendra Nagar</p>
+<p>Shivarampally</p>
+<p>Budwel</p>
+<p>Bhavani Colony</p>
+
+<p><b>Contact:</b> 7981762621</p>
+
 </div>
 
 <footer>
-<h2 style="color:white">Farmers Vegetables Hub</h2>
+
+<h2>🥬 Farmers Vegetables Hub</h2>
+
 <p>Fresh vegetables for every family.</p>
-<p>Delivery Areas: Rajendra Nagar | Shivarampally | Budwel | Bhavani Colony</p>
-<p>WhatsApp Orders: 7981762621</p>
+
+<p>Quality | Freshness | Trust</p>
+
+<p>WhatsApp: 7981762621</p>
+
 <p>© 2026 Farmers Vegetables Hub</p>
+
 </footer>
 
 <script>
+
 const products=[
+
 {name:"Tomatoes",price:30,category:"Daily",image:"https://images.unsplash.com/photo-1546094096-0df4bcaaa337?w=500"},
+
 {name:"Onions",price:40,category:"Daily",image:"https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=500"},
+
 {name:"Potatoes",price:35,category:"Root",image:"https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=500"},
+
 {name:"Carrots",price:60,category:"Root",image:"https://images.unsplash.com/photo-1445282768818-728615cc910a?w=500"},
+
 {name:"Green Chillies",price:50,category:"Daily",image:"https://images.unsplash.com/photo-1588252303782-cb80119abd6d?w=500"},
+
 {name:"Brinjal",price:40,category:"Daily",image:"https://images.unsplash.com/photo-1659261200720-cc66f4a6c17e?w=500"},
+
 {name:"Cabbage",price:35,category:"Daily",image:"https://images.unsplash.com/photo-1594282486552-05b4d80fbb9f?w=500"},
+
 {name:"Cauliflower",price:50,category:"Daily",image:"https://images.unsplash.com/photo-1568584711075-3d021a7c3ca3?w=500"},
+
 {name:"Spinach",price:25,category:"Leafy",image:"https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=500"},
-{name:"Cucumber",price:30,category:"Daily",image:"https://images.unsplash.com/photo-1604977042946-1eecc30f269e?w=500"}
+
+{name:"Cucumber",price:30,category:"Daily",image:"https://images.unsplash.com/photo-1604977042946-1eecc30f269e?w=500"},
+
+{name:"Capsicum",price:60,category:"Daily",image:"https://images.unsplash.com/photo-1563565375-f3fdfdbefa83?w=500"},
+
+{name:"Beetroot",price:45,category:"Root",image:"https://images.unsplash.com/photo-1570197788417-0e82375c9371?w=500"},
+
+{name:"Radish",price:35,category:"Root",image:"https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?w=500"},
+
+{name:"Drumstick",price:60,category:"Daily",image:"https://images.unsplash.com/photo-1601493700631-2b16ec4b4716?w=500"},
+
+{name:"Bottle Gourd",price:35,category:"Daily",image:"https://images.unsplash.com/photo-1568702846914-96b305d2aaeb?w=500"},
+
+{name:"Bitter Gourd",price:45,category:"Daily",image:"https://images.unsplash.com/photo-1604977042946-1eecc30f269e?w=500"},
+
+{name:"Ridge Gourd",price:40,category:"Daily",image:"https://images.unsplash.com/photo-1598170845058-32b9d6a5da37?w=500"},
+
+{name:"Pumpkin",price:35,category:"Other",image:"https://images.unsplash.com/photo-1506917728037-b6af01a7d403?w=500"},
+
+{name:"Lady Finger",price:45,category:"Daily",image:"https://images.unsplash.com/photo-1589927986089-35812388d1f4?w=500"},
+
+{name:"Green Peas",price:80,category:"Other",image:"https://images.unsplash.com/photo-1587735243615-c03f25aaff15?w=500"},
+
+{name:"Beans",price:60,category:"Daily",image:"https://images.unsplash.com/photo-1567375698348-5d9d5ae99de0?w=500"},
+
+{name:"Broccoli",price:100,category:"Other",image:"https://images.unsplash.com/photo-1459411621453-7b03977f4bfc?w=500"},
+
+{name:"Mushroom",price:120,category:"Other",image:"https://images.unsplash.com/photo-1504545102780-26774c1bb073?w=500"},
+
+{name:"Coriander Leaves",price:15,category:"Leafy",image:"https://images.unsplash.com/photo-1600326145552-327f74b9c189?w=500"},
+
+{name:"Mint Leaves",price:15,category:"Leafy",image:"https://images.unsplash.com/photo-1628556270448-4d4e4148e1b1?w=500"},
+
+{name:"Methi Leaves",price:20,category:"Leafy",image:"https://images.unsplash.com/photo-1576045057995-568f588f82fb?w=500"},
+
+{name:"Spring Onion",price:35,category:"Leafy",image:"https://images.unsplash.com/photo-1587049352846-4a222e784d38?w=500"},
+
+{name:"Sweet Corn",price:50,category:"Other",image:"https://images.unsplash.com/photo-1551754655-cd27e38d2076?w=500"},
+
+{name:"Raw Banana",price:40,category:"Other",image:"https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?w=500"},
+
+{name:"Sweet Potato",price:45,category:"Root",image:"https://images.unsplash.com/photo-1518977676601-b53f82aba655?w=500"}
+
 ];
 
 let cartItems=[];
 
+let currentCategory="All";
+
 function display(list){
-document.getElementById("products").innerHTML=list.map(p=>`
+
+document.getElementById("products").innerHTML=
+
+list.map((p)=>`
+
 <div class="card">
-<img src="${p.image}" alt="${p.name}" loading="lazy">
+
+<img
+src="${p.image}"
+alt="${p.name}"
+loading="lazy"
+onerror="this.src='https://images.unsplash.com/photo-1540420773420-3366772f4999?w=500'">
+
 <div class="details">
+
 <h3>${p.name}</h3>
+
 <div class="price">₹${p.price}/kg</div>
-<button onclick="add('${p.name}')">Add to Cart</button>
-</div></div>`).join("");
+
+<select id="qty-${p.name}">
+<option value="0.5">½ kg</option>
+<option value="1" selected>1 kg</option>
+<option value="2">2 kg</option>
+</select>
+
+<button class="add-btn"
+onclick="add('${p.name}')">
++ Add to Cart
+</button>
+
+</div>
+</div>
+
+`).join("");
+
 }
 
 function add(name){
+
 let p=products.find(x=>x.name===name);
-let item=cartItems.find(x=>x.name===name);
-if(item)item.qty++;
-else cartItems.push({...p,qty:1});
+
+let qty=parseFloat(
+document.getElementById("qty-"+name).value
+);
+
+let item=cartItems.find(
+x=>x.name===name && x.qty===qty
+);
+
+if(item){
+item.count++;
+}else{
+cartItems.push({
+...p,
+qty:qty,
+count:1
+});
+}
+
 update();
+
+alert(name+" added to cart!");
+
 }
 
 function update(){
-document.getElementById("count").textContent=cartItems.reduce((a,b)=>a+b.qty,0);
-document.getElementById("items").innerHTML=cartItems.map((p,i)=>`
+
+document.getElementById("count").textContent=
+cartItems.reduce((a,b)=>a+b.count,0);
+
+document.getElementById("items").innerHTML=
+
+cartItems.length ?
+
+cartItems.map((p,i)=>`
+
 <div class="cart-item">
-<span>${p.name} — ₹${p.price*p.qty}</span>
+
 <div>
+<b>${p.name}</b><br>
+₹${p.price}/kg × ${p.qty*p.count} kg
+</div>
+
+<div class="cart-controls">
+
 <button onclick="change(${i},-1)">−</button>
-${p.qty} kg
+
+${p.qty*p.count} kg
+
 <button onclick="change(${i},1)">+</button>
-<button onclick="removeItem(${i})">Remove</button>
-</div></div>`).join("");
-document.getElementById("total").textContent=cartItems.reduce((a,b)=>a+b.price*b.qty,0);
+
+<button onclick="removeItem(${i})">
+Remove
+</button>
+
+</div>
+
+</div>
+
+`).join(""):
+
+'<p class="empty">Your cart is empty.</p>';
+
+let total=cartItems.reduce(
+(a,b)=>a+b.price*b.qty*b.count,0
+);
+
+document.getElementById("total").textContent=
+total.toFixed(2);
+
 }
 
 function change(i,n){
-cartItems[i].qty+=n;
-if(cartItems[i].qty<=0)cartItems.splice(i,1);
-update();
+
+cartItems[i].count+=n;
+
+if(cartItems[i].count<=0){
+cartItems.splice(i,1);
 }
 
-function removeItem(i){cartItems.splice(i,1);update()}
+update();
+
+}
+
+function removeItem(i){
+
+cartItems.splice(i,1);
+
+update();
+
+}
 
 function showCart(){
+
 let c=document.getElementById("cart");
+
 c.classList.toggle("hidden");
-if(!c.classList.contains("hidden"))c.scrollIntoView({behavior:"smooth"});
+
+if(!c.classList.contains("hidden")){
+c.scrollIntoView({behavior:"smooth"});
+}
+
+}
+
+function filter(category,button){
+
+currentCategory=category;
+
+document.querySelectorAll(".category").forEach(
+b=>b.classList.remove("active")
+);
+
+button.classList.add("active");
+
+searchProducts();
+
 }
 
 function searchProducts(){
-let q=document.getElementById("search").value.toLowerCase();
-display(products.filter(p=>p.name.toLowerCase().includes(q)));
-}
 
-function filter(category){
-display(category==="All"?products:products.filter(p=>p.category===category));
+let q=document.getElementById("search")
+.value.toLowerCase();
+
+let result=products.filter(p=>
+
+p.name.toLowerCase().includes(q) &&
+
+(currentCategory==="All" ||
+p.category===currentCategory)
+
+);
+
+display(result);
+
 }
 
 function checkout(){
-if(!cartItems.length){alert("Your cart is empty");return;}
-let message="Hello Farmers Vegetables Hub! I want to order:\n\n";
+
+if(!cartItems.length){
+
+alert("Your cart is empty!");
+
+return;
+
+}
+
+let message=
+"Hello Farmers Vegetables Hub! I want to place an order:\n\n";
+
 let total=0;
+
 cartItems.forEach(p=>{
-message+=`${p.name}: ${p.qty} kg × ₹${p.price} = ₹${p.qty*p.price}\n`;
-total+=p.qty*p.price;
+
+let amount=p.price*p.qty*p.count;
+
+message+=
+`${p.name}: ${p.qty*p.count} kg × ₹${p.price}/kg = ₹${amount}\n`;
+
+total+=amount;
+
 });
-message+=`\nTotal: ₹${total}\n\nPlease confirm my order and delivery details.`;
-window.open("https://wa.me/917981762621?text="+encodeURIComponent(message),"_blank");
+
+message+=
+`\nTotal: ₹${total.toFixed(2)}`;
+
+message+=
+"\n\nPlease confirm availability and delivery charges.\n";
+
+message+=
+"Please contact me for delivery details.";
+
+window.open(
+"https://wa.me/917981762621?text="+
+encodeURIComponent(message),
+"_blank"
+);
+
 }
 
 display(products);
+
+update();
+
 </script>
 
 </body>
