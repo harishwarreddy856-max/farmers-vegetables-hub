@@ -546,11 +546,9 @@ list.map((p)=>`
 <div class="card">
 
 <img
-src="${p.image}"
+src="https://loremflickr.com/500/400/${encodeURIComponent(p.name)}"
 alt="${p.name}"
-loading="lazy"
-onerror="this.src='https://images.unsplash.com/photo-1540420773420-3366772f4999?w=500'">
-
+loading="lazy">
 <div class="details">
 
 <h3>${p.name}</h3>
