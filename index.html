@@ -399,8 +399,30 @@ let selectedCategory = "All";
 let cart = [];
 
 function imageURL(name) {
-    return "https://www.themealdb.com/images/ingredients/" +
-        encodeURIComponent(name) + ".png";
+
+    const images = {
+        "Tomato": "https://commons.wikimedia.org/wiki/Special:FilePath/Tomato%20(1).jpg?width=600",
+
+        "Onion": "https://commons.wikimedia.org/wiki/Special:FilePath/Onions%20700x530.jpg?width=600",
+
+        "Potato": "https://commons.wikimedia.org/wiki/Special:FilePath/A%20Potato.jpg?width=600",
+
+        "Carrot": "https://commons.wikimedia.org/wiki/Special:FilePath/CARROT.jpg?width=600",
+
+        "Beetroot": "https://commons.wikimedia.org/wiki/Special:FilePath/Beet%20root.JPG?width=600",
+
+        "Radish": "https://commons.wikimedia.org/wiki/Special:FilePath/Radishes%20fresh%20from%20the%20garden.jpg?width=600",
+
+        "Sweet Potato": "https://commons.wikimedia.org/wiki/Special:FilePath/Pile%20of%20Sweet%20Potatoes%20at%20Barkin%20Dogo%20Market%2C%20Kaduna%20North%2001.jpg?width=600",
+
+        "Spinach": "https://commons.wikimedia.org/wiki/Special:FilePath/Fresh%20Spinach%20leaves.jpg?width=600",
+
+        "Methi Leaves": "https://commons.wikimedia.org/wiki/Special:FilePath/Methi%20leaves.jpg?width=600",
+
+        "Coriander Leaves": "https://commons.wikimedia.org/wiki/Special:FilePath/Coriander%20leaves.jpg?width=600"
+    };
+
+    return images[name] || "https://placehold.co/500x350/e8f5e9/176b38?text=" + encodeURIComponent(name);
 }
 
 function setCategory(category, button) {
